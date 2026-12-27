@@ -1,9 +1,15 @@
-Desenvolvedor Backend com foco em Java e Spring Boot, apaixonado por transformar regras de negócio em código limpo, escalável e bem estruturado. Tenho experiência no desenvolvimento de APIs REST, modelagem de banco de dados e aplicação de boas práticas como Clean Code e princípios SOLID.
+# Hi, I'm Erivelton 👋
 
-Atualmente busco oportunidades como Java Developer, com interesse em projetos que envolvam arquitetura de sistemas, microsserviços e soluções orientadas a dados.
+Full Stack Java Developer. I worked in a supermarket for 13 years, 8 of them as manager. Now I build the software that stores run on.
 
-🔹 Tecnologias principais: Java, Spring Boot, JPA, Hibernate, SQL
-🔹 Conceitos: REST APIs, validação, testes, arquitetura em camadas
-🔹 Foco atual: aprofundar conhecimentos em microsserviços e cloud
+## What I've built
 
-Sempre aprendendo, sempre construindo.
+- **Supermarket POS/ERP** (private code): keeps selling when the internet drops and syncs later without duplicate sales. Load tested at 73 sales per second across 10 checkouts.
+- **Online ordering for an ice cream shop** (private code): in production.
+- **[Barbershop chain system](https://github.com/EriveltonArantes/rede-barbearias-api)** (open code): online booking, POS and finance, with a [live demo](https://rede-barbearias-api-frontend.vercel.app).
+
+**Stack:** Java 21, Spring Boot, React, TypeScript, PostgreSQL, Docker, GitHub Actions, JUnit, Playwright
+
+Italian (EU) citizen, based in Brazil. Open to relocation or remote work.
+
+[LinkedIn](https://www.linkedin.com/in/erivelton-arantes) · [Portfolio](https://eriveltonarantes.github.io/erivelton-portfolio/)
